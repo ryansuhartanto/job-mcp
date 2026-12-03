@@ -44,6 +44,10 @@ export const JobSummarySchema = z.object({
 	workArrangement: WorkArrangementSchema.optional(),
 	employmentType: z.string().optional(),
 	createdAt: z.iso.datetime({ offset: true }).optional(),
+	updatedAt: z.iso
+		.datetime({ offset: true })
+		.optional()
+		.describe("Last edit or re-listing, when the board reports it"),
 	salary: SalarySchema.optional(),
 	experienceYears: z
 		.object({ min: z.number().optional(), max: z.number().optional() })

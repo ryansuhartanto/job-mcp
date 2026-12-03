@@ -75,6 +75,7 @@ describe("glints.search", () => {
 			workArrangement: "remote",
 			employmentType: "Internship",
 			createdAt: "2026-04-18T11:46:44.638Z",
+			updatedAt: "2026-11-26T18:12:41.421Z",
 			salary: undefined,
 			experienceYears: { min: 0, max: 1 },
 		});
