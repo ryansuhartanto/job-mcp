@@ -6,6 +6,7 @@ import {
 } from "@job-mcp/core";
 import { type CallToolResult, McpServer } from "@modelcontextprotocol/server";
 
+import { describeError } from "@/errors";
 import { getInput, searchInput } from "@/tools";
 
 function failure(error: unknown): CallToolResult {
@@ -14,7 +15,7 @@ function failure(error: unknown): CallToolResult {
 		content: [
 			{
 				type: "text",
-				text: error instanceof Error ? error.message : String(error),
+				text: describeError(error),
 			},
 		],
 	};
