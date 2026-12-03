@@ -32,5 +32,6 @@
 	},
 	"devDependencies": {
 		"@anthropic-ai/mcpb": "^2.1.2"
-	}
+	},
+	"mcpName": "io.github.ryansuhartanto/job-mcp"
 }

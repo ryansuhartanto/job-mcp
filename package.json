@@ -47,5 +47,6 @@
 			"version": ">=1.4.5",
 			"onFail": "download"
 		}
-	}
+	},
+	"mcpName": "io.github.ryansuhartanto/job-mcp"
 }
