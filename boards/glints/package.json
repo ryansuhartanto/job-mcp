@@ -2,6 +2,8 @@
 	"name": "@job-mcp/glints",
 	"version": "0.0.0",
 	"private": true,
+	"description": "Glints Indonesia search and job details for io.github.ryansuhartanto/job-mcp",
+	"author": "Ryan Suhartanto <suhartanto@kekkon.nexus>",
 	"type": "module",
 	"exports": {
 		".": "./src/index.ts"

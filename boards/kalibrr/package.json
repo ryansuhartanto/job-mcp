@@ -2,6 +2,8 @@
 	"name": "@job-mcp/kalibrr",
 	"version": "0.0.0",
 	"private": true,
+	"description": "Kalibrr job search for io.github.ryansuhartanto/job-mcp",
+	"author": "Ryan Suhartanto <suhartanto@kekkon.nexus>",
 	"type": "module",
 	"exports": {
 		".": "./src/index.ts"

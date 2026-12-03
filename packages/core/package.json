@@ -2,6 +2,18 @@
 	"name": "@job-mcp/core",
 	"version": "0.0.0",
 	"private": true,
+	"description": "MCP server that searches Indonesian job boards",
+	"keywords": [
+		"glints",
+		"indonesia",
+		"job-board",
+		"jobs",
+		"jobstreet",
+		"mcp",
+		"mcpb",
+		"model-context-protocol"
+	],
+	"author": "Ryan Suhartanto <suhartanto@kekkon.nexus>",
 	"type": "module",
 	"exports": {
 		".": "./src/index.ts",

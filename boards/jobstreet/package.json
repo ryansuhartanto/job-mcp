@@ -2,6 +2,8 @@
 	"name": "@job-mcp/jobstreet",
 	"version": "0.0.0",
 	"private": true,
+	"description": "JobStreet Indonesia search and job details for io.github.ryansuhartanto/job-mcp, through Cloudflare via stealthcdp",
+	"author": "Ryan Suhartanto <suhartanto@kekkon.nexus>",
 	"type": "module",
 	"exports": {
 		".": "./src/index.ts"

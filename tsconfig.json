@@ -7,7 +7,7 @@
 		"types": ["*"],
 		"skipLibCheck": true
 	},
-	"files": [],
+	"include": ["scripts", "test"],
 	"references": [
 		{ "path": "packages/core" },
 		{ "path": "packages/server" },
