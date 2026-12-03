@@ -4,13 +4,11 @@
 	"compilerOptions": {
 		"noEmit": false,
 		"emitDeclarationOnly": true,
-		"rootDir": ".",
 		"outDir": "dist",
 		"paths": {
 			"@/*": ["./src/*"]
 		}
 	},
-	"include": ["src", "scripts", "package.json", "manifest.json", "server.json"],
 	"references": [
 		{
 			"path": "../core"
@@ -21,5 +19,6 @@
 		{
 			"path": "../../boards/jobstreet"
 		}
-	]
+	],
+	"include": ["**/*", "**/*.json"]
 }

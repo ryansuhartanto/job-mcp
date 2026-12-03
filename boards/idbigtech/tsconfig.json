@@ -4,13 +4,14 @@
 	"compilerOptions": {
 		"noEmit": false,
 		"emitDeclarationOnly": true,
-		"rootDir": "src",
 		"outDir": "dist",
-
 		"paths": {
 			"@/*": ["./src/*"]
 		}
 	},
-	"include": ["src"],
-	"references": [{ "path": "../../packages/core" }]
+	"references": [
+		{
+			"path": "../../packages/core"
+		}
+	]
 }
