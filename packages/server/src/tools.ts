@@ -9,6 +9,11 @@ function ids(boards: readonly Board[]): BoardIds {
 	return list as BoardIds;
 }
 
+const CREATED_AT = {
+	created: "createdAt is when the posting was created",
+	listed: "createdAt is when the ad went live, not when it was created",
+} as const satisfies Record<NonNullable<Board["createdAt"]>, string>;
+
 function describeCapabilities(board: Board) {
 	const { location, workArrangement, paging, maxLimit } = board.capabilities;
 	const filters = [
@@ -16,7 +21,13 @@ function describeCapabilities(board: Board) {
 		workArrangement && "workArrangement",
 		paging && "page",
 	].filter(Boolean);
-	return `${board.id} (${board.label}): limit up to ${maxLimit}${filters.length > 0 ? `, supports ${filters.join(", ")}` : ", no filters"}`;
+	return [
+		`${board.id} (${board.label}): limit up to ${maxLimit}`,
+		filters.length > 0 ? `supports ${filters.join(", ")}` : "no filters",
+		board.createdAt && CREATED_AT[board.createdAt],
+	]
+		.filter(Boolean)
+		.join(", ");
 }
 
 /**

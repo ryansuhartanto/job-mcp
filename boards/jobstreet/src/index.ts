@@ -277,6 +277,8 @@ export function createJobStreet(clearance: ClearanceProvider): Board {
 	return {
 		id: "jobstreet",
 		label: LABEL,
+		// listedAt can be months after the id's era, so it is not the creation time.
+		createdAt: "listed",
 		capabilities: {
 			detail: true,
 			location: true,

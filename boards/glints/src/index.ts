@@ -293,6 +293,7 @@ async function searchPage(
 export const glints: Board = {
 	id: "glints",
 	label: LABEL,
+	createdAt: "created",
 	capabilities: {
 		detail: true,
 		location: false,

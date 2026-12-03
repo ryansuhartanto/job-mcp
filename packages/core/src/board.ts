@@ -30,6 +30,11 @@ export interface Board {
 	readonly id: BoardId;
 	readonly label: string;
 	readonly capabilities: Capabilities;
+	/**
+	 * What a job's `createdAt` holds: when the posting was created, or when
+	 * the ad went live. Left out until confirmed against the live site.
+	 */
+	readonly createdAt?: "created" | "listed";
 	search(params: SearchParams, context: BoardContext): Promise<SearchResult>;
 	/** `undefined` when the board has no job with this id. */
 	get(id: string, context: BoardContext): Promise<Job | undefined>;

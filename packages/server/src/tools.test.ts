@@ -4,10 +4,15 @@ import * as z from "zod";
 
 import { getInput, searchInput } from "@/tools";
 
-function board(id: Board["id"], capabilities: Capabilities): Board {
+function board(
+	id: Board["id"],
+	capabilities: Capabilities,
+	createdAt?: Board["createdAt"],
+): Board {
 	return {
 		id,
 		label: id,
+		...(createdAt ? { createdAt } : {}),
 		capabilities,
 		search: () => Promise.reject(new Error("unused")),
 		get: () => Promise.reject(new Error("unused")),
@@ -22,13 +27,17 @@ const boards = [
 		paging: false,
 		maxLimit: 50,
 	}),
-	board("jobstreet", {
-		detail: true,
-		location: true,
-		workArrangement: true,
-		paging: true,
-		maxLimit: 100,
-	}),
+	board(
+		"jobstreet",
+		{
+			detail: true,
+			location: true,
+			workArrangement: true,
+			paging: true,
+			maxLimit: 100,
+		},
+		"listed",
+	),
 	board("kalibrr", {
 		detail: false,
 		location: true,
@@ -110,8 +119,11 @@ describe("searchInput", () => {
 		expect(description).toContain(
 			"glints (glints): limit up to 50, supports workArrangement",
 		);
+		expect(description).toMatch(
+			/kalibrr \(kalibrr\): limit up to 20, supports location, page(?:;|$)/,
+		);
 		expect(description).toContain(
-			"kalibrr (kalibrr): limit up to 20, supports location, page",
+			"jobstreet (jobstreet): limit up to 100, supports location, workArrangement, page, createdAt is when the ad went live, not when it was created",
 		);
 	});
 });
