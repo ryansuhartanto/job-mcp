@@ -1,3 +1,5 @@
+import { currentSession, FLATPAK_SESSION, fillSession } from "@/session";
+
 export interface Clearance {
 	/** `cf_clearance=…`, for the Cookie header. */
 	readonly cookie: string;
@@ -40,10 +42,13 @@ export function browserClearance(
 	let pending: Promise<Clearance> | undefined;
 
 	async function obtain(): Promise<Clearance> {
+		const session = currentSession();
 		const { Browser } = await import("stealthcdp");
 		await using browser = await Browser.launch({
 			headless: true,
 			maskHeadless: true,
+			// MCP hosts may start the server without these, and Flatpak Chrome then fails to start.
+			env: session ? fillSession(process.env, FLATPAK_SESSION, session) : {},
 			...(options.executablePath
 				? { executablePath: options.executablePath }
 				: {}),
