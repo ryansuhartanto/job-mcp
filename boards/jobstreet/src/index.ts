@@ -186,7 +186,7 @@ export function toSummary(job: SearchJob): JobSummary | undefined {
  * @returns The trimmed HTML, or `undefined` when nothing is left.
  */
 function trimContent(html: string | null | undefined) {
-	return nonBlank(html?.replace(/(?:<p>\s*(?:<br\s*\/?>)?\s*<\/p>\s*)+$/i, ""));
+	return nonBlank(html?.replace(/(?:<p>\s*(?:<br\s*\/?>\s*)?<\/p>\s*)+$/i, ""));
 }
 
 function detailVariables(jobId: string) {

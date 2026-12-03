@@ -172,6 +172,24 @@ describe("jobstreet.get", () => {
 		expect(job?.description).not.toMatch(/<p>\s*(<br>)?\s*<\/p>$/);
 	});
 
+	it(
+		"trims a long run of spaces in linear time",
+		{ timeout: 1000 },
+		async () => {
+			const long = structuredClone(detail) as {
+				data: { jobDetails: { job: { content: string } } };
+			};
+			const content = `<p>${" ".repeat(100_000)}x`;
+			long.data.jobDetails.job.content = content;
+
+			const job = await createJobStreet(fakeClearance()).get("96058288", {
+				http: fakeHttp(long),
+			});
+
+			expect(job?.description).toBe(content.trim());
+		},
+	);
+
 	it("returns undefined for an unknown id", async () => {
 		const job = await createJobStreet(fakeClearance()).get("1", {
 			// JobStreet answers null for an id it does not know.
