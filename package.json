@@ -1,0 +1,10 @@
+{
+	"name": "job-mcp",
+	"private": true,
+	"type": "module",
+	"devDependencies": {
+		"@commitlint/cli": "^21.3.0",
+		"@kekkon-nexus/config": "^4.3.1",
+		"vite-plus": "^1.8.0"
+	}
+}

@@ -1,0 +1,3 @@
+{
+	"extends": ["@kekkon-nexus/config/ts", "@kekkon-nexus/config/ts/strict"]
+}

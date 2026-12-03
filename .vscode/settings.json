@@ -1,0 +1,18 @@
+{
+	"editor.insertSpaces": false,
+	"editor.tabSize": 2,
+
+	"npm.scriptRunner": "vp",
+
+	"oxc.enable": true,
+	"editor.defaultFormatter": "oxc.oxc-vscode",
+
+	"editor.codeActionsOnSave": {
+		"source.fixAll.oxc": "explicit"
+	},
+	"editor.formatOnSave": true,
+	"editor.formatOnSaveMode": "file",
+
+	"js/ts.experimental.useTsgo": true,
+	"js/ts.tsdk.path": "./node_modules/tsrs/tsdk"
+}
