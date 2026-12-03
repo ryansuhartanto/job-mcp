@@ -183,7 +183,7 @@ export function toSummary(job: GlintsJob): JobSummary | undefined {
 		employmentType: job.type
 			? (EMPLOYMENT_TYPES.get(job.type) ?? job.type)
 			: undefined,
-		postedAt: job.createdAt ?? job.updatedAt ?? undefined,
+		createdAt: job.createdAt ?? job.updatedAt ?? undefined,
 		salary: salary(job),
 		experienceYears:
 			min === undefined && max === undefined ? undefined : { min, max },

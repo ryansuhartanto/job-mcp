@@ -174,7 +174,7 @@ export function toSummary(job: SearchJob): JobSummary | undefined {
 			?.map((item) => ARRANGEMENT_BY_ID.get(item.id ?? ""))
 			.find((item) => item !== undefined),
 		employmentType: workTypes?.length ? workTypes.join(", ") : undefined,
-		postedAt: job.listedAt?.dateTimeUtc ?? undefined,
+		createdAt: job.listedAt?.dateTimeUtc ?? undefined,
 		salary: salary(job),
 		abstract: job.abstract ?? undefined,
 	};
@@ -332,7 +332,7 @@ export function createJobStreet(clearance: ClearanceProvider): Board {
 				url: jobUrl(job.id),
 				...place(job.location?.label),
 				employmentType: job.workTypes?.label ?? undefined,
-				postedAt: job.listedAt?.dateTimeUtc ?? undefined,
+				createdAt: job.listedAt?.dateTimeUtc ?? undefined,
 				salary: label ? { text: label } : undefined,
 				abstract: job.abstract ?? undefined,
 				category: job.classifications?.[0]?.label ?? undefined,

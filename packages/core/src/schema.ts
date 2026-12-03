@@ -43,7 +43,7 @@ export const JobSummarySchema = z.object({
 	region: z.string().optional().describe("Province"),
 	workArrangement: WorkArrangementSchema.optional(),
 	employmentType: z.string().optional(),
-	postedAt: z.iso.datetime({ offset: true }).optional(),
+	createdAt: z.iso.datetime({ offset: true }).optional(),
 	salary: SalarySchema.optional(),
 	experienceYears: z
 		.object({ min: z.number().optional(), max: z.number().optional() })

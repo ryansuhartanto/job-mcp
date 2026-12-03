@@ -96,7 +96,7 @@ describe("jobstreet.search", () => {
 			region: "Banten",
 			workArrangement: "onsite",
 			employmentType: "Contract/Temp",
-			postedAt: "2026-11-23T07:05:15.000Z",
+			createdAt: "2026-11-23T07:05:15.000Z",
 			salary: {
 				text: "Rp\u00A010.000.000 – Rp\u00A012.000.000 per month",
 				min: 10_000_000,

@@ -74,7 +74,7 @@ describe("glints.search", () => {
 			region: "DKI Jakarta",
 			workArrangement: "remote",
 			employmentType: "Internship",
-			postedAt: "2026-04-18T11:46:44.638Z",
+			createdAt: "2026-04-18T11:46:44.638Z",
 			salary: undefined,
 			experienceYears: { min: 0, max: 1 },
 		});
