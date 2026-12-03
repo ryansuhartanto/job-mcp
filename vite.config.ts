@@ -11,6 +11,12 @@ export default defineConfig({
 			builtin: true,
 			node: true,
 		},
+		rules: {
+			// Zod schemas nest one call per field, so any response shape goes past the limit.
+			"unicorn/max-nested-calls": "off",
+			// It reads Zod's `.catch()` fallbacks as promise chains.
+			"unicorn/prefer-top-level-await": "off",
+		},
 		options: {
 			typeAware: true,
 			typeCheck: true,
@@ -18,5 +24,9 @@ export default defineConfig({
 	},
 	staged: {
 		"*": "vp check --fix --no-error-on-unmatched-pattern",
+	},
+
+	resolve: {
+		tsconfigPaths: true,
 	},
 });

@@ -1,3 +1,16 @@
 {
-	"extends": ["@kekkon-nexus/config/ts", "@kekkon-nexus/config/ts/strict"]
+	"$schema": "https://www.schemastore.org/tsconfig",
+	"extends": ["@kekkon-nexus/config/ts", "@kekkon-nexus/config/ts/strict"],
+	"compilerOptions": {
+		"noEmit": true,
+		"resolveJsonModule": true,
+		"types": ["*"],
+		"skipLibCheck": true
+	},
+	"files": [],
+	"references": [
+		{
+			"path": "packages/core"
+		}
+	]
 }
