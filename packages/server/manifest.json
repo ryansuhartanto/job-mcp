@@ -3,7 +3,7 @@
 	"manifest_version": "0.4",
 	"name": "job-mcp",
 	"display_name": "Indonesian job boards",
-	"version": "0.1.3",
+	"version": "0.2.0",
 	"description": "Search Glints and JobStreet Indonesia and read full job postings.",
 	"author": {
 		"name": "Ryan Suhartanto",
