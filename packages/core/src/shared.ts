@@ -77,3 +77,14 @@ export function nonBlank(value: string | null | undefined): string | undefined {
 	const text = value?.trim();
 	return text === undefined || text === "" ? undefined : text;
 }
+
+/**
+ * Like {@link nonBlank}, after removing the invisible characters some advertisers paste into names.
+ * @param value Text from a board.
+ * @returns The cleaned text, or `undefined` when nothing is left.
+ */
+export function cleanText(
+	value: string | null | undefined,
+): string | undefined {
+	return nonBlank(value?.replaceAll(/[\u{200B}\u{2060}\u{FEFF}]/gu, ""));
+}

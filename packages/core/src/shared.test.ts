@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vite-plus/test";
 
-import { formatSalary, salaryPeriod, titleMatches } from "@/shared";
+import { cleanText, formatSalary, salaryPeriod, titleMatches } from "@/shared";
 
 describe("titleMatches", () => {
 	it("needs every query word in the title, ignoring case, spaces and punctuation", () => {
@@ -36,5 +36,15 @@ describe("formatSalary", () => {
 		expect(formatSalary(undefined, 5_000_000, undefined, "hour")).toBe(
 			"up to 5,000,000 / hour",
 		);
+	});
+});
+
+describe("cleanText", () => {
+	it("removes zero-width spaces, word joiners and BOMs, then trims", () => {
+		expect(cleanText("PT. SOLUSI EKSPLORASI REMBULAN UTAMA\u200B")).toBe(
+			"PT. SOLUSI EKSPLORASI REMBULAN UTAMA",
+		);
+		expect(cleanText("\uFEFF PT A\u2060B ")).toBe("PT AB");
+		expect(cleanText("\u200B")).toBeUndefined();
 	});
 });
