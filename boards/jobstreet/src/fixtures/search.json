@@ -11,6 +11,9 @@
 							"id": "61020132",
 							"name": "PT Platinumetrix Global Inovasi"
 						},
+						"organisation": {
+							"companyProfileUrl": "https://id.jobstreet.com/companies/platinumetrix-global-innovations-168559044458671"
+						},
 						"location": {
 							"countryCode": "ID",
 							"displayName": {
@@ -35,67 +38,13 @@
 								{
 									"name": "Contract/Temp"
 								}
-							],
-							"product": null
+							]
 						},
 						"workArrangements": [
 							{
-								"id": "1",
-								"label": {
-									"text": "On-site"
-								}
+								"id": "1"
 							}
-						],
-						"url": null
-					},
-					{
-						"id": "95785423",
-						"title": "Digital Front End (DFE) Engineer",
-						"abstract": "Prepare and deliver accurate digital print files while driving quality, efficiency, and customer satisfaction.",
-						"advertiser": {
-							"id": "60172784",
-							"name": "PT Rieckermann Indonesia"
-						},
-						"location": {
-							"countryCode": "ID",
-							"displayName": {
-								"text": "South Jakarta, Jakarta"
-							}
-						},
-						"listedAt": {
-							"dateTimeUtc": "2026-11-09T14:15:40.000Z"
-						},
-						"salary": {
-							"min": 7333333,
-							"max": 11000000,
-							"currency": "IDR",
-							"period": "monthly"
-						},
-						"cjs": {
-							"salary": {
-								"hideSalary": true,
-								"displayValue": null
-							},
-							"workTypes": [
-								{
-									"name": "Full time"
-								}
-							],
-							"product": {
-								"branding": {
-									"companyLogoURL": "https://bx-branding-gateway.cloud.seek.com.au/8cbfbae3-0efc-46ed-bd68-e00a6f59c3d3.1/jdpLogo"
-								}
-							}
-						},
-						"workArrangements": [
-							{
-								"id": "1",
-								"label": {
-									"text": "On-site"
-								}
-							}
-						],
-						"url": null
+						]
 					},
 					{
 						"id": "96000132",
@@ -104,6 +53,9 @@
 						"advertiser": {
 							"id": "60940130",
 							"name": "PT Insura Media Solusi (Jakarta)"
+						},
+						"organisation": {
+							"companyProfileUrl": "https://id.jobstreet.com/companies/insura-media-solutions-168552128129447"
 						},
 						"location": {
 							"countryCode": "ID",
@@ -129,22 +81,56 @@
 								{
 									"name": "Full time"
 								}
-							],
-							"product": {
-								"branding": {
-									"companyLogoURL": "https://bx-branding-gateway.cloud.seek.com.au/64c46ccc-96a9-463d-8d12-06cb351837e3.1/jdpLogo"
-								}
-							}
+							]
 						},
 						"workArrangements": [
 							{
-								"id": "1",
-								"label": {
-									"text": "On-site"
-								}
+								"id": "1"
 							}
-						],
-						"url": null
+						]
+					},
+					{
+						"id": "95785423",
+						"title": "Digital Front End (DFE) Engineer",
+						"abstract": "Prepare and deliver accurate digital print files while driving quality, efficiency, and customer satisfaction.",
+						"advertiser": {
+							"id": "60172784",
+							"name": "PT Rieckermann Indonesia"
+						},
+						"organisation": {
+							"companyProfileUrl": "https://id.jobstreet.com/companies/rieckermann-indonesia-168542465082877"
+						},
+						"location": {
+							"countryCode": "ID",
+							"displayName": {
+								"text": "South Jakarta, Jakarta"
+							}
+						},
+						"listedAt": {
+							"dateTimeUtc": "2026-11-09T14:15:40.000Z"
+						},
+						"salary": {
+							"min": 7333333,
+							"max": 11000000,
+							"currency": "IDR",
+							"period": "monthly"
+						},
+						"cjs": {
+							"salary": {
+								"hideSalary": true,
+								"displayValue": null
+							},
+							"workTypes": [
+								{
+									"name": "Full time"
+								}
+							]
+						},
+						"workArrangements": [
+							{
+								"id": "1"
+							}
+						]
 					},
 					{
 						"id": "96202254",
@@ -153,6 +139,9 @@
 						"advertiser": {
 							"id": "60898176",
 							"name": "PT Timedoor Indonesia"
+						},
+						"organisation": {
+							"companyProfileUrl": "https://id.jobstreet.com/companies/timedoor-168552600996535"
 						},
 						"location": {
 							"countryCode": "ID",
@@ -178,18 +167,13 @@
 								{
 									"name": "Contract/Temp"
 								}
-							],
-							"product": null
+							]
 						},
 						"workArrangements": [
 							{
-								"id": "1",
-								"label": {
-									"text": "On-site"
-								}
+								"id": "1"
 							}
-						],
-						"url": null
+						]
 					},
 					{
 						"id": "96058856",
@@ -198,6 +182,9 @@
 						"advertiser": {
 							"id": "61020132",
 							"name": "PT Platinumetrix Global Inovasi"
+						},
+						"organisation": {
+							"companyProfileUrl": "https://id.jobstreet.com/companies/platinumetrix-global-innovations-168559044458671"
 						},
 						"location": {
 							"countryCode": "ID",
@@ -223,24 +210,19 @@
 								{
 									"name": "Full time"
 								}
-							],
-							"product": null
+							]
 						},
 						"workArrangements": [
 							{
-								"id": "1",
-								"label": {
-									"text": "On-site"
-								}
+								"id": "1"
 							}
-						],
-						"url": null
+						]
 					}
 				],
 				"pagination": {
 					"page": 1,
 					"pageSize": 5,
-					"resultCount": 509
+					"resultCount": 532
 				}
 			}
 		}

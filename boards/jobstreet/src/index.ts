@@ -36,16 +36,21 @@ const ARRANGEMENT_BY_ID = new Map(
 );
 
 const SEARCH_QUERY =
-	"query JobSearchV7($params: JobSearchV7QueryInput!, $locale: Locale!) { jobSearchV7(params: $params) { results { jobs { id title abstract advertiser { name } location { countryCode displayName { text } } listedAt { dateTimeUtc } salary { min max currency period } cjs { salary { hideSalary displayValue } workTypes { name(locale: $locale) } } workArrangements { id } } pagination { page pageSize resultCount } } } }";
+	"query JobSearchV7($params: JobSearchV7QueryInput!, $locale: Locale!) { jobSearchV7(params: $params) { results { jobs { id title abstract advertiser { id name } organisation { companyProfileUrl } location { countryCode displayName { text } } listedAt { dateTimeUtc } salary { min max currency period } cjs { salary { hideSalary displayValue } workTypes { name(locale: $locale) } } workArrangements { id } } pagination { page pageSize resultCount } } } }";
 // The server rejects variables the query does not declare, so these stay in step with `detailVariables`.
 const DETAIL_QUERY =
-	'query jobDetails($jobId: ID!, $jobDetailsViewedCorrelationId: String!, $sessionId: String!, $zone: Zone!, $locale: Locale!, $languageCode: LanguageCodeIso!) { jobDetails(id: $jobId, tracking: {channel: "WEB", jobDetailsViewedCorrelationId: $jobDetailsViewedCorrelationId, sessionId: $sessionId}) { job { id title isExpired content(platform: WEB) abstract salary { label currencyLabel(zone: $zone) } workTypes { label(locale: $locale) } listedAt { dateTimeUtc } location { label(locale: $locale, type: LONG) } advertiser { id name(locale: $locale) } classifications { label(languageCode: $languageCode) } shareLink(platform: WEB, zone: $zone, locale: $locale) } } }';
+	'query jobDetails($jobId: ID!, $jobDetailsViewedCorrelationId: String!, $sessionId: String!, $zone: Zone!, $locale: Locale!, $languageCode: LanguageCodeIso!) { jobDetails(id: $jobId, tracking: {channel: "WEB", jobDetailsViewedCorrelationId: $jobDetailsViewedCorrelationId, sessionId: $sessionId}) { job { id title isExpired content(platform: WEB) abstract salary { label currencyLabel(zone: $zone) } workTypes { label(locale: $locale) } listedAt { dateTimeUtc } location { label(locale: $locale, type: LONG) } advertiser { id name(locale: $locale) } classifications { label(languageCode: $languageCode) } shareLink(platform: WEB, zone: $zone, locale: $locale) } companyProfile(zone: $zone) { companyNameSlug } } }';
 
 const SearchJobSchema = z.object({
 	id: z.string(),
 	title: z.string(),
 	abstract: z.string().nullish(),
-	advertiser: z.object({ name: z.string().nullish() }).nullish(),
+	advertiser: z
+		.object({ id: z.string().nullish(), name: z.string().nullish() })
+		.nullish(),
+	organisation: z
+		.object({ companyProfileUrl: z.url().nullish().catch(undefined) })
+		.nullish(),
 	location: z
 		.object({
 			countryCode: z.string().nullish(),
@@ -110,13 +115,24 @@ const DetailJob = z.object({
 	workTypes: z.object({ label: z.string().nullish() }).nullish(),
 	listedAt: z.object({ dateTimeUtc: z.string().nullish() }).nullish(),
 	location: z.object({ label: z.string().nullish() }).nullish(),
-	advertiser: z.object({ name: z.string().nullish() }).nullish(),
+	advertiser: z
+		.object({ id: z.string().nullish(), name: z.string().nullish() })
+		.nullish(),
 	classifications: z.array(z.object({ label: z.string().nullish() })).nullish(),
 });
 
 const DetailResponse = z.object({
 	data: z
-		.object({ jobDetails: z.object({ job: DetailJob.nullish() }).nullish() })
+		.object({
+			jobDetails: z
+				.object({
+					job: DetailJob.nullish(),
+					companyProfile: z
+						.object({ companyNameSlug: z.string().nullish() })
+						.nullish(),
+				})
+				.nullish(),
+		})
 		.nullish(),
 	errors: GraphqlErrors,
 });
@@ -168,6 +184,8 @@ export function toSummary(job: SearchJob): JobSummary | undefined {
 		id: job.id,
 		title: job.title,
 		company,
+		companyId: job.advertiser?.id ?? undefined,
+		companyUrl: job.organisation?.companyProfileUrl ?? undefined,
 		url: jobUrl(job.id),
 		...place(job.location?.displayName?.text),
 		workArrangement: job.workArrangements
@@ -316,7 +334,8 @@ export function createJobStreet(clearance: ClearanceProvider): Board {
 			});
 			const response = DetailResponse.safeParse(raw);
 			if (!response.success) throw new HttpError(LABEL, "invalid");
-			const job = response.data.data?.jobDetails?.job;
+			const details = response.data.data?.jobDetails;
+			const job = details?.job;
 			if (!job) {
 				const code = response.data.errors?.[0]?.extensions?.code;
 				if (code && code !== "NOT_FOUND")
@@ -324,11 +343,16 @@ export function createJobStreet(clearance: ClearanceProvider): Board {
 				return undefined;
 			}
 			const label = job.salary?.label?.trim();
+			const slug = details.companyProfile?.companyNameSlug;
 			return {
 				board: "jobstreet",
 				id: job.id,
 				title: job.title,
 				company: job.advertiser?.name ?? "",
+				companyId: job.advertiser?.id ?? undefined,
+				companyUrl: slug
+					? `${ORIGIN}/companies/${encodeURIComponent(slug)}`
+					: undefined,
 				url: jobUrl(job.id),
 				...place(job.location?.label),
 				employmentType: job.workTypes?.label ?? undefined,

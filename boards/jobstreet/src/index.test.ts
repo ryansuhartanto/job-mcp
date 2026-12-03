@@ -81,7 +81,7 @@ describe("jobstreet.search", () => {
 		expect(result).toMatchObject({
 			board: "jobstreet",
 			page: 1,
-			total: 509,
+			total: 532,
 			hasMore: true,
 		});
 		expect(result.jobs).toHaveLength(5);
@@ -90,6 +90,9 @@ describe("jobstreet.search", () => {
 			id: "96058288",
 			title: "Frontend Reactjs Developer",
 			company: "PT Platinumetrix Global Inovasi",
+			companyId: "61020132",
+			companyUrl:
+				"https://id.jobstreet.com/companies/platinumetrix-global-innovations-168559044458671",
 			url: "https://id.jobstreet.com/job/96058288",
 			location: "South Tangerang, Banten",
 			city: "South Tangerang",
@@ -115,7 +118,7 @@ describe("jobstreet.search", () => {
 			{ http: fakeHttp(search) },
 		);
 
-		expect(result.jobs[1]).toMatchObject({
+		expect(result.jobs[2]).toMatchObject({
 			title: "Digital Front End (DFE) Engineer",
 			salary: undefined,
 		});
@@ -166,6 +169,9 @@ describe("jobstreet.get", () => {
 			id: "96058288",
 			title: "Frontend Reactjs Developer",
 			company: "PT Platinumetrix Global Inovasi",
+			companyId: "61020132",
+			companyUrl:
+				"https://id.jobstreet.com/companies/platinumetrix-global-innovations-168559044458671",
 			url: "https://id.jobstreet.com/job/96058288",
 			expired: false,
 		});

@@ -68,6 +68,9 @@ describe("glints.search", () => {
 			id: "43445430-7936-45a6-882a-68c1d3de4eaa",
 			title: "Frontend Developer",
 			company: "DMS Group",
+			companyId: "d1909a84-d60d-455e-b469-4bef07ca3e92",
+			companyUrl:
+				"https://glints.com/id/companies/d1909a84-d60d-455e-b469-4bef07ca3e92",
 			url: "https://glints.com/id/opportunities/jobs/43445430-7936-45a6-882a-68c1d3de4eaa",
 			location: "Jatinegara, Jakarta Timur, DKI Jakarta",
 			city: "Jakarta Timur",

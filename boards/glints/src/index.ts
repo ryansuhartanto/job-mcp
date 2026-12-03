@@ -78,7 +78,11 @@ const GlintsJobSchema = z.object({
 		)
 		.nullish(),
 	company: z
-		.object({ name: z.string().nullish(), brandName: z.string().nullish() })
+		.object({
+			id: z.string().nullish(),
+			name: z.string().nullish(),
+			brandName: z.string().nullish(),
+		})
 		.nullish(),
 	city: z.object({ name: z.string().nullish() }).nullish(),
 	country: z.object({ code: z.string().nullish() }).nullish(),
@@ -120,6 +124,15 @@ const DetailResponse = z.object({
 
 export function jobUrl(id: string): string {
 	return `https://glints.com/id/opportunities/jobs/${encodeURIComponent(id)}`;
+}
+
+/**
+ * Glints redirects this to the company page, whose slug the API does not return.
+ * @param id The company id.
+ * @returns The company page URL.
+ */
+export function companyUrl(id: string): string {
+	return `https://glints.com/id/companies/${encodeURIComponent(id)}`;
 }
 
 function placeAt(job: GlintsJob, level: number) {
@@ -168,6 +181,7 @@ export function toSummary(job: GlintsJob): JobSummary | undefined {
 	const location =
 		[district, city, region].filter(Boolean).join(", ") ||
 		job.location?.formattedName;
+	const companyId = job.company?.id ?? undefined;
 	const min = job.minYearsOfExperience ?? undefined;
 	const max = job.maxYearsOfExperience ?? undefined;
 	return {
@@ -175,6 +189,8 @@ export function toSummary(job: GlintsJob): JobSummary | undefined {
 		id: job.id,
 		title: job.title,
 		company,
+		companyId,
+		companyUrl: companyId === undefined ? undefined : companyUrl(companyId),
 		url: jobUrl(job.id),
 		location: location ?? undefined,
 		city,

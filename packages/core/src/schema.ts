@@ -37,6 +37,8 @@ export const JobSummarySchema = z.object({
 	id: z.string().describe("Pass to get_job with the same board"),
 	title: z.string(),
 	company: z.string(),
+	companyId: z.string().optional(),
+	companyUrl: z.url().optional().describe("The company's page on the board"),
 	url: z.url(),
 	location: z.string().optional(),
 	city: z.string().optional(),
