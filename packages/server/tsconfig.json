@@ -1,0 +1,20 @@
+{
+	"$schema": "https://www.schemastore.org/tsconfig",
+	"extends": "../../tsconfig.json",
+	"compilerOptions": {
+		"noEmit": false,
+		"emitDeclarationOnly": true,
+		"rootDir": ".",
+		"outDir": "dist",
+
+		"paths": {
+			"@/*": ["./src/*"]
+		}
+	},
+	"include": ["src", "scripts", "package.json", "manifest.json"],
+	"references": [
+		{ "path": "../core" },
+		{ "path": "../../boards/glints" },
+		{ "path": "../../boards/jobstreet" }
+	]
+}

@@ -1,0 +1,22 @@
+{
+	"name": "@job-mcp/server",
+	"version": "0.0.0",
+	"private": true,
+	"bin": {
+		"job-mcp": "./src/index.ts"
+	},
+	"type": "module",
+	"scripts": {
+		"bundle": "bun run scripts/bundle.ts"
+	},
+	"dependencies": {
+		"@job-mcp/core": "workspace:*",
+		"@job-mcp/glints": "workspace:*",
+		"@job-mcp/jobstreet": "workspace:*",
+		"@modelcontextprotocol/server": "catalog:",
+		"zod": "catalog:"
+	},
+	"devDependencies": {
+		"@anthropic-ai/mcpb": "^2.1.2"
+	}
+}

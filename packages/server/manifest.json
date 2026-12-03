@@ -1,0 +1,63 @@
+{
+	"$schema": "https://raw.githubusercontent.com/anthropics/mcpb/main/dist/mcpb-manifest-v0.4.schema.json",
+	"manifest_version": "0.4",
+	"name": "job-mcp",
+	"display_name": "Indonesian job boards",
+	"version": "0.0.0",
+	"description": "Search Glints and JobStreet Indonesia and read full job postings.",
+	"author": {
+		"name": "Ryan Suhartanto",
+		"email": "suhartanto@kekkon.nexus"
+	},
+	"server": {
+		"type": "binary",
+		"entry_point": "server/job-mcp",
+		"mcp_config": {
+			"command": "${__dirname}/server/job-mcp",
+			"env": {
+				"JOB_MCP_GLINTS": "${user_config.glints}",
+				"JOB_MCP_JOBSTREET": "${user_config.jobstreet}",
+				"CHROME_PATH": "${user_config.chrome_path}",
+				"JOB_MCP_CHROME_PROFILE": "${user_config.chrome_profile}"
+			}
+		}
+	},
+	"tools": [
+		{
+			"name": "search_jobs",
+			"description": "Search one job board and return job summaries."
+		},
+		{
+			"name": "get_job",
+			"description": "Get the full posting for a job found with search_jobs."
+		}
+	],
+	"user_config": {
+		"glints": {
+			"type": "boolean",
+			"title": "Glints",
+			"description": "Search Glints Indonesia.",
+			"default": true
+		},
+		"jobstreet": {
+			"type": "boolean",
+			"title": "JobStreet",
+			"description": "Search JobStreet Indonesia. Needs Chrome, Chromium or Edge installed to pass Cloudflare.",
+			"default": true
+		},
+		"chrome_path": {
+			"type": "file",
+			"title": "Chrome executable",
+			"description": "Browser used for JobStreet. Leave empty to detect it.",
+			"required": false,
+			"default": ""
+		},
+		"chrome_profile": {
+			"type": "directory",
+			"title": "Chrome profile directory",
+			"description": "Only needed when the browser is sandboxed (e.g. Flatpak) and cannot use a temporary profile.",
+			"required": false,
+			"default": ""
+		}
+	}
+}
