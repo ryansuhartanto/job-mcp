@@ -20,9 +20,7 @@ jobs:
       - uses: oven-sh/setup-bun@v2
       - run: bun ci
 
-      # Dependabot capitalises "Bump", which the subject-case rule rejects
-      - if: github.actor != 'dependabot[bot]'
-        run: bun commitlint --last
+      - run: bun commitlint --last
       - run: bun vp check
       - run: bun run test
 
