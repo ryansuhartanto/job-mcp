@@ -32,7 +32,8 @@
 		"fmt": "vp fmt",
 		"lint": "vp lint",
 		"test": "vp test",
-		"bundle": "bun run --cwd packages/server bundle"
+		"bundle": "bun run --cwd packages/server bundle",
+		"bump": "bun run scripts/bump.ts"
 	},
 	"devDependencies": {
 		"@commitlint/cli": "^21.3.0",

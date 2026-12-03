@@ -6,15 +6,20 @@
 		"emitDeclarationOnly": true,
 		"rootDir": ".",
 		"outDir": "dist",
-
 		"paths": {
 			"@/*": ["./src/*"]
 		}
 	},
-	"include": ["src", "scripts", "package.json", "manifest.json"],
+	"include": ["src", "scripts", "package.json", "manifest.json", "server.json"],
 	"references": [
-		{ "path": "../core" },
-		{ "path": "../../boards/glints" },
-		{ "path": "../../boards/jobstreet" }
+		{
+			"path": "../core"
+		},
+		{
+			"path": "../../boards/glints"
+		},
+		{
+			"path": "../../boards/jobstreet"
+		}
 	]
 }

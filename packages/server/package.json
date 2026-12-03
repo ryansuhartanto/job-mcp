@@ -20,7 +20,8 @@
 	},
 	"type": "module",
 	"scripts": {
-		"bundle": "bun run scripts/bundle.ts"
+		"bundle": "bun run scripts/bundle.ts",
+		"registry": "bun run scripts/registry.ts"
 	},
 	"dependencies": {
 		"@job-mcp/core": "workspace:*",

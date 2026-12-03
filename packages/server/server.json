@@ -1,0 +1,12 @@
+{
+	"$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+	"name": "io.github.ryansuhartanto/job-mcp",
+	"title": "Indonesian job boards",
+	"description": "Search Glints and JobStreet Indonesia and read full job postings.",
+	"repository": {
+		"url": "https://github.com/ryansuhartanto/job-mcp",
+		"source": "github"
+	},
+	"version": "0.0.0",
+	"packages": []
+}
