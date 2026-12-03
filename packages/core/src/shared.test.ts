@@ -40,7 +40,7 @@ describe("formatSalary", () => {
 });
 
 describe("cleanText", () => {
-	it("removes zero-width spaces, word joiners and BOMs, then trims", () => {
+	it("removes invisible characters, then trims", () => {
 		expect(cleanText("PT. SOLUSI EKSPLORASI REMBULAN UTAMA\u200B")).toBe(
 			"PT. SOLUSI EKSPLORASI REMBULAN UTAMA",
 		);

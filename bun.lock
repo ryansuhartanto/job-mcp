@@ -60,6 +60,7 @@
       "name": "@job-mcp/core",
       "version": "0.0.0",
       "dependencies": {
+        "char-out": "catalog:",
         "zod": "catalog:",
       },
     },
@@ -83,6 +84,7 @@
   },
   "catalog": {
     "@modelcontextprotocol/server": "^2.4.0",
+    "char-out": "^3.0.0",
     "stealthcdp": "^0.1.2",
     "zod": "^4.6.7",
   },
@@ -408,6 +410,8 @@
     "chai": ["chai@6.3.0", "", {}, "sha512-XWAtwJ6OHO+tj0EKCs0Y2UamnyOxseZWltU4x2U2wh8g4AigdjwvtUjvLP2tqkA/avxHEtzxNaqGq/YGNwckKg=="],
 
     "chalk": ["chalk@4.1.2", "", { "dependencies": { "ansi-styles": "^4.1.0", "supports-color": "^7.1.0" } }, "sha512-oKnbhFyRIXpUuez8iBMmyEa4nbj4IOQyuhc/wy9kY7/WVPcwIO9VA668Pu8RkO7+0G76SLROeyw9CpQ061i4mA=="],
+
+    "char-out": ["char-out@3.0.0", "", { "bin": { "char-out": "bin/char-out.js" } }, "sha512-vUoeJoQcyf9nYaMUxXqRlbCFnq8JPjnF7vv34ZjdxWeHJXj53Eo/1DFwZzIHG1G5u3X9IVh6v+P9dlN4Wgo/eg=="],
 
     "chardet": ["chardet@0.7.0", "", {}, "sha512-mT8iDcrh03qDGRRmoA2hmBJnxpllMR+0/0qlzjqZES6NdiWDcZkCNAk4rPFZ9Q85r27unkiNNg8ZOiwZXBHwcA=="],
 

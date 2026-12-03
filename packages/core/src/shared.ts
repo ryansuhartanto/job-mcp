@@ -1,3 +1,5 @@
+import { replace as stripInvisible } from "char-out";
+
 import type { SalaryPeriod } from "@/schema";
 
 const compact = (text: string) =>
@@ -86,5 +88,7 @@ export function nonBlank(value: string | null | undefined): string | undefined {
 export function cleanText(
 	value: string | null | undefined,
 ): string | undefined {
-	return nonBlank(value?.replaceAll(/[\u{200B}\u{2060}\u{FEFF}]/gu, ""));
+	return nonBlank(
+		value === null || value === undefined ? value : stripInvisible(value),
+	);
 }
