@@ -17,43 +17,22 @@ jobs:
   qc:
     uses: ./.github/workflows/ci.yaml
 
-  bundle:
+  publish-draft:
     needs: [qc]
 
-    strategy:
-      fail-fast: false
-      matrix:
-        target:
-          - bun-linux-x64
-          - bun-linux-arm64
-          - bun-linux-x64-musl
-          - bun-linux-arm64-musl
-          - bun-darwin-x64
-          - bun-darwin-arm64
-          - bun-windows-x64
-          - bun-windows-arm64
+    permissions:
+      contents: write
 
     runs-on: ubuntu-latest
 
     steps:
       - uses: actions/checkout@v7
-
-      - uses: oven-sh/setup-bun@v2
-      - run: bun ci
-
-      # bun cross-compiles, so every target builds on Linux
-      - run: bun run bundle "$TARGET"
-        env:
-          TARGET: ${{ matrix.target }}
-
-      - uses: actions/upload-artifact@v7
+      - uses: taiki-e/create-gh-release-action@v1
         with:
-          name: ${{ matrix.target }}
-          path: packages/server/dist/*.mcpb
-          archive: false
+          draft: true
 
-  release:
-    needs: [bundle]
+  publish-bundles:
+    needs: [publish-draft]
 
     permissions:
       contents: write
@@ -71,13 +50,27 @@ jobs:
         with:
           subject-path: "*.mcpb"
 
-      - run: gh release create "$GITHUB_REF_NAME" *.mcpb --verify-tag --generate-notes
+      - run: gh release upload "$GITHUB_REF_NAME" *.mcpb
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
 
-  registry:
-    needs: [release]
+  publish-release:
+    needs: [publish-bundles]
+
+    permissions:
+      contents: write
+
+    runs-on: ubuntu-latest
+
+    steps:
+      - run: gh release edit "$GITHUB_REF_NAME" --draft=false
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+
+  publish-registry:
+    needs: [publish-release]
     environment: publish
 
     permissions:

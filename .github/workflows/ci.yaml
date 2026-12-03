@@ -23,3 +23,37 @@ jobs:
       - run: bun commitlint --last
       - run: bun vp check
       - run: bun run test
+
+  bundle:
+    strategy:
+      fail-fast: false
+      matrix:
+        target:
+          - bun-linux-x64
+          - bun-linux-arm64
+          - bun-linux-x64-musl
+          - bun-linux-arm64-musl
+          - bun-darwin-x64
+          - bun-darwin-arm64
+          - bun-windows-x64
+          - bun-windows-arm64
+
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: oven-sh/setup-bun@v2
+      - run: bun ci
+
+      # bun cross-compiles, so every target builds on Linux
+      - run: bun run bundle "$TARGET"
+        env:
+          TARGET: ${{ matrix.target }}
+
+      - if: github.ref_type == 'tag'
+        uses: actions/upload-artifact@v7
+        with:
+          name: ${{ matrix.target }}
+          path: packages/server/dist/*.mcpb
+          archive: false
