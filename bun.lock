@@ -65,7 +65,7 @@
     },
     "packages/server": {
       "name": "@job-mcp/server",
-      "version": "0.0.0",
+      "version": "0.1.0",
       "bin": {
         "job-mcp": "./src/index.ts",
       },
