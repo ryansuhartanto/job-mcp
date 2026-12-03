@@ -8,14 +8,15 @@ export default defineConfig({
 	lint: {
 		extends: [oxlint, vp],
 		env: {
-			"builtin": true,
-			"shared-node-browser": true,
-			"browser": true,
-			"node": true,
+			builtin: true,
+			node: true,
 		},
 		options: {
 			typeAware: true,
 			typeCheck: true,
 		},
+	},
+	staged: {
+		"*": "vp check --fix --no-error-on-unmatched-pattern",
 	},
 });
