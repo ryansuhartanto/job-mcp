@@ -7,6 +7,7 @@ import {
 	type Salary,
 	type WorkArrangement,
 	amount,
+	cleanText,
 	formatSalary,
 	nonBlank,
 	salaryPeriod,
@@ -172,7 +173,7 @@ function salary(job: SearchJob): Salary | undefined {
  * @returns The summary, or `undefined` for a job outside Indonesia or without a company.
  */
 export function toSummary(job: SearchJob): JobSummary | undefined {
-	const company = job.advertiser?.name;
+	const company = cleanText(job.advertiser?.name);
 	if (!company) return undefined;
 	const country = job.location?.countryCode;
 	if (country && country.toUpperCase() !== "ID") return undefined;
@@ -348,7 +349,7 @@ export function createJobStreet(clearance: ClearanceProvider): Board {
 				board: "jobstreet",
 				id: job.id,
 				title: job.title,
-				company: job.advertiser?.name ?? "",
+				company: cleanText(job.advertiser?.name) ?? "",
 				companyId: job.advertiser?.id ?? undefined,
 				companyUrl: slug
 					? `${ORIGIN}/companies/${encodeURIComponent(slug)}`
