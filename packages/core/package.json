@@ -13,6 +13,7 @@
 		"mcpb",
 		"model-context-protocol"
 	],
+	"license": "MIT",
 	"author": "Ryan Suhartanto <suhartanto@kekkon.nexus>",
 	"type": "module",
 	"exports": {

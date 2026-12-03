@@ -3,6 +3,7 @@
 	"version": "0.0.0",
 	"private": true,
 	"description": "Career pages of Indonesian big tech companies for io.github.ryansuhartanto/job-mcp",
+	"license": "MIT",
 	"author": "Ryan Suhartanto <suhartanto@kekkon.nexus>",
 	"type": "module",
 	"exports": {

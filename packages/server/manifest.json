@@ -9,6 +9,7 @@
 		"name": "Ryan Suhartanto",
 		"email": "suhartanto@kekkon.nexus"
 	},
+	"license": "MIT",
 	"server": {
 		"type": "binary",
 		"entry_point": "server/job-mcp",
