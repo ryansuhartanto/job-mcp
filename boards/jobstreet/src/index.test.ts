@@ -125,6 +125,15 @@ describe("jobstreet.search", () => {
 		expect(result.jobs[1]).not.toHaveProperty("city");
 	});
 
+	it("spells work types with a hyphen like Glints", async () => {
+		const result = await createJobStreet(fakeClearance()).search(
+			{ query: "frontend", page: 1, limit: 5 },
+			{ http: fakeHttp(search) },
+		);
+
+		expect(result.jobs[1]?.employmentType).toBe("Full-time");
+	});
+
 	it("leaves out a salary the advertiser hid", async () => {
 		const result = await createJobStreet(fakeClearance()).search(
 			{ query: "frontend", page: 1, limit: 5 },

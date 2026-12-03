@@ -161,6 +161,16 @@ function place(label: string | null | undefined) {
 	return { location: text, city, region };
 }
 
+const WORK_TYPES = new Map([
+	["Full time", "Full-time"],
+	["Part time", "Part-time"],
+]);
+
+function workType(name: string | null | undefined) {
+	const text = nonBlank(name);
+	return text === undefined ? undefined : (WORK_TYPES.get(text) ?? text);
+}
+
 function salary(job: SearchJob): Salary | undefined {
 	if (!job.salary || job.cjs?.salary?.hideSalary) return undefined;
 	const min = amount(job.salary.min);
@@ -189,7 +199,7 @@ export function toSummary(job: SearchJob): JobSummary | undefined {
 	const country = job.location?.countryCode;
 	if (country && country.toUpperCase() !== "ID") return undefined;
 	const workTypes = job.cjs?.workTypes
-		?.map((type) => type.name)
+		?.map((type) => workType(type.name))
 		.filter(Boolean);
 	return {
 		board: "jobstreet",
@@ -367,7 +377,7 @@ export function createJobStreet(clearance: ClearanceProvider): Board {
 					: undefined,
 				url: jobUrl(job.id),
 				...place(job.location?.label),
-				employmentType: job.workTypes?.label ?? undefined,
+				employmentType: workType(job.workTypes?.label),
 				createdAt: job.listedAt?.dateTimeUtc ?? undefined,
 				salary: label ? { text: label } : undefined,
 				abstract: job.abstract ?? undefined,
