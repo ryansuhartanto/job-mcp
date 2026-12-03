@@ -1,0 +1,16 @@
+{
+	"$schema": "https://www.schemastore.org/tsconfig",
+	"extends": "../../tsconfig.json",
+	"compilerOptions": {
+		"noEmit": false,
+		"emitDeclarationOnly": true,
+		"rootDir": "src",
+		"outDir": "dist",
+
+		"paths": {
+			"@/*": ["./src/*"]
+		}
+	},
+	"include": ["src"],
+	"references": [{ "path": "../../packages/core" }]
+}

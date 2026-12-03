@@ -9,17 +9,13 @@
 	},
 	"files": [],
 	"references": [
-		{
-			"path": "packages/core"
-		},
-		{
-			"path": "packages/server"
-		},
-		{
-			"path": "boards/glints"
-		},
-		{
-			"path": "boards/jobstreet"
-		}
+		{ "path": "packages/core" },
+		{ "path": "packages/server" },
+		{ "path": "boards/dealls" },
+		{ "path": "boards/glints" },
+		{ "path": "boards/idbigtech" },
+		{ "path": "boards/jobstreet" },
+		{ "path": "boards/kalibrr" },
+		{ "path": "boards/techinasia" }
 	]
 }

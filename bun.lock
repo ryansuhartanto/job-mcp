@@ -11,12 +11,26 @@
         "vite-plus": "^1.8.0",
       },
     },
+    "boards/dealls": {
+      "name": "@job-mcp/dealls",
+      "version": "0.0.0",
+      "dependencies": {
+        "@job-mcp/core": "workspace:*",
+      },
+    },
     "boards/glints": {
       "name": "@job-mcp/glints",
       "version": "0.0.0",
       "dependencies": {
         "@job-mcp/core": "workspace:*",
         "zod": "catalog:",
+      },
+    },
+    "boards/idbigtech": {
+      "name": "@job-mcp/idbigtech",
+      "version": "0.0.0",
+      "dependencies": {
+        "@job-mcp/core": "workspace:*",
       },
     },
     "boards/jobstreet": {
@@ -26,6 +40,20 @@
         "@job-mcp/core": "workspace:*",
         "stealthcdp": "catalog:",
         "zod": "catalog:",
+      },
+    },
+    "boards/kalibrr": {
+      "name": "@job-mcp/kalibrr",
+      "version": "0.0.0",
+      "dependencies": {
+        "@job-mcp/core": "workspace:*",
+      },
+    },
+    "boards/techinasia": {
+      "name": "@job-mcp/techinasia",
+      "version": "0.0.0",
+      "dependencies": {
+        "@job-mcp/core": "workspace:*",
       },
     },
     "packages/core": {
@@ -143,11 +171,19 @@
 
     "@job-mcp/core": ["@job-mcp/core@workspace:packages/core"],
 
+    "@job-mcp/dealls": ["@job-mcp/dealls@workspace:boards/dealls"],
+
     "@job-mcp/glints": ["@job-mcp/glints@workspace:boards/glints"],
+
+    "@job-mcp/idbigtech": ["@job-mcp/idbigtech@workspace:boards/idbigtech"],
 
     "@job-mcp/jobstreet": ["@job-mcp/jobstreet@workspace:boards/jobstreet"],
 
+    "@job-mcp/kalibrr": ["@job-mcp/kalibrr@workspace:boards/kalibrr"],
+
     "@job-mcp/server": ["@job-mcp/server@workspace:packages/server"],
+
+    "@job-mcp/techinasia": ["@job-mcp/techinasia@workspace:boards/techinasia"],
 
     "@jridgewell/resolve-uri": ["@jridgewell/resolve-uri@3.1.3", "", {}, "sha512-lhTtjtoEArWBjismtfS761S9Hlyn+nIZqOZVYoZ1Xn82PMNMVnk+jj/NhC4fAXGTs7ydONcJiR5vyQBTMDu27g=="],
 
