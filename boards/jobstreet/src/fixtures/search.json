@@ -1,0 +1,248 @@
+{
+	"data": {
+		"jobSearchV7": {
+			"results": {
+				"jobs": [
+					{
+						"id": "96058288",
+						"title": "Frontend Reactjs Developer",
+						"abstract": "Kembangkan solusi frontend end-to-end dan berkontribusi pada inovasi teknologi perbankan.",
+						"advertiser": {
+							"id": "61020132",
+							"name": "PT Platinumetrix Global Inovasi"
+						},
+						"location": {
+							"countryCode": "ID",
+							"displayName": {
+								"text": "South Tangerang, Banten"
+							}
+						},
+						"listedAt": {
+							"dateTimeUtc": "2026-11-23T07:05:15.000Z"
+						},
+						"salary": {
+							"min": 10000000,
+							"max": 12000000,
+							"currency": "IDR",
+							"period": "monthly"
+						},
+						"cjs": {
+							"salary": {
+								"hideSalary": false,
+								"displayValue": "Rp 10.000.000 – Rp 12.000.000 per month"
+							},
+							"workTypes": [
+								{
+									"name": "Contract/Temp"
+								}
+							],
+							"product": null
+						},
+						"workArrangements": [
+							{
+								"id": "1",
+								"label": {
+									"text": "On-site"
+								}
+							}
+						],
+						"url": null
+					},
+					{
+						"id": "95785423",
+						"title": "Digital Front End (DFE) Engineer",
+						"abstract": "Prepare and deliver accurate digital print files while driving quality, efficiency, and customer satisfaction.",
+						"advertiser": {
+							"id": "60172784",
+							"name": "PT Rieckermann Indonesia"
+						},
+						"location": {
+							"countryCode": "ID",
+							"displayName": {
+								"text": "South Jakarta, Jakarta"
+							}
+						},
+						"listedAt": {
+							"dateTimeUtc": "2026-11-09T14:15:40.000Z"
+						},
+						"salary": {
+							"min": 7333333,
+							"max": 11000000,
+							"currency": "IDR",
+							"period": "monthly"
+						},
+						"cjs": {
+							"salary": {
+								"hideSalary": true,
+								"displayValue": null
+							},
+							"workTypes": [
+								{
+									"name": "Full time"
+								}
+							],
+							"product": {
+								"branding": {
+									"companyLogoURL": "https://bx-branding-gateway.cloud.seek.com.au/8cbfbae3-0efc-46ed-bd68-e00a6f59c3d3.1/jdpLogo"
+								}
+							}
+						},
+						"workArrangements": [
+							{
+								"id": "1",
+								"label": {
+									"text": "On-site"
+								}
+							}
+						],
+						"url": null
+					},
+					{
+						"id": "96000132",
+						"title": "Frontend Developer (Web / Mobile)",
+						"abstract": "• Web Frontend Developer (React JS / Angular JS / TypeScript)\n• Mobile app Frontend Developer (Java / Kotlin / Flutter / React Native / Swift, dll)",
+						"advertiser": {
+							"id": "60940130",
+							"name": "PT Insura Media Solusi (Jakarta)"
+						},
+						"location": {
+							"countryCode": "ID",
+							"displayName": {
+								"text": "Jakarta"
+							}
+						},
+						"listedAt": {
+							"dateTimeUtc": "2026-11-19T10:10:33.000Z"
+						},
+						"salary": {
+							"min": 9000000,
+							"max": 13000000,
+							"currency": "IDR",
+							"period": "monthly"
+						},
+						"cjs": {
+							"salary": {
+								"hideSalary": false,
+								"displayValue": "Rp 9.000.000 – Rp 13.000.000 per month"
+							},
+							"workTypes": [
+								{
+									"name": "Full time"
+								}
+							],
+							"product": {
+								"branding": {
+									"companyLogoURL": "https://bx-branding-gateway.cloud.seek.com.au/64c46ccc-96a9-463d-8d12-06cb351837e3.1/jdpLogo"
+								}
+							}
+						},
+						"workArrangements": [
+							{
+								"id": "1",
+								"label": {
+									"text": "On-site"
+								}
+							}
+						],
+						"url": null
+					},
+					{
+						"id": "96202254",
+						"title": "[Internship] Frontend Developer",
+						"abstract": "-",
+						"advertiser": {
+							"id": "60898176",
+							"name": "PT Timedoor Indonesia"
+						},
+						"location": {
+							"countryCode": "ID",
+							"displayName": {
+								"text": "Denpasar, Bali"
+							}
+						},
+						"listedAt": {
+							"dateTimeUtc": "2026-11-30T08:18:39.000Z"
+						},
+						"salary": {
+							"min": 666667,
+							"max": 1000000,
+							"currency": "IDR",
+							"period": "monthly"
+						},
+						"cjs": {
+							"salary": {
+								"hideSalary": true,
+								"displayValue": null
+							},
+							"workTypes": [
+								{
+									"name": "Contract/Temp"
+								}
+							],
+							"product": null
+						},
+						"workArrangements": [
+							{
+								"id": "1",
+								"label": {
+									"text": "On-site"
+								}
+							}
+						],
+						"url": null
+					},
+					{
+						"id": "96058856",
+						"title": "Frontend Developer",
+						"abstract": "Pengalaman menggunakan react.js",
+						"advertiser": {
+							"id": "61020132",
+							"name": "PT Platinumetrix Global Inovasi"
+						},
+						"location": {
+							"countryCode": "ID",
+							"displayName": {
+								"text": "Tangerang, Banten"
+							}
+						},
+						"listedAt": {
+							"dateTimeUtc": "2026-11-23T07:23:46.000Z"
+						},
+						"salary": {
+							"min": 9000000,
+							"max": 12000000,
+							"currency": "IDR",
+							"period": "monthly"
+						},
+						"cjs": {
+							"salary": {
+								"hideSalary": false,
+								"displayValue": "Rp 9.000.000 – Rp 12.000.000 per month"
+							},
+							"workTypes": [
+								{
+									"name": "Full time"
+								}
+							],
+							"product": null
+						},
+						"workArrangements": [
+							{
+								"id": "1",
+								"label": {
+									"text": "On-site"
+								}
+							}
+						],
+						"url": null
+					}
+				],
+				"pagination": {
+					"page": 1,
+					"pageSize": 5,
+					"resultCount": 509
+				}
+			}
+		}
+	}
+}

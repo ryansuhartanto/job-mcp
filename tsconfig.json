@@ -14,6 +14,9 @@
 		},
 		{
 			"path": "boards/glints"
+		},
+		{
+			"path": "boards/jobstreet"
 		}
 	]
 }

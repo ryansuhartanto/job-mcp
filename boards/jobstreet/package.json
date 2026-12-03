@@ -1,0 +1,14 @@
+{
+	"name": "@job-mcp/jobstreet",
+	"version": "0.0.0",
+	"private": true,
+	"type": "module",
+	"exports": {
+		".": "./src/index.ts"
+	},
+	"dependencies": {
+		"@job-mcp/core": "workspace:*",
+		"stealthcdp": "catalog:",
+		"zod": "catalog:"
+	}
+}

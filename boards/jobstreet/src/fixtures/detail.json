@@ -1,0 +1,36 @@
+{
+	"data": {
+		"jobDetails": {
+			"job": {
+				"id": "96058288",
+				"title": "Frontend Reactjs Developer",
+				"isExpired": false,
+				"content": "<p><strong>Pengalaman dan Kualifikasi Minimum:</strong></p><ul><li><p>Bachelor's Degree Computer Science/Information Technology</p></li><li><p>At least 3 year of working experience as Lead Frontend Developer</p></li><li><p>Have Experience in Banking Industry</p></li><li><p>Have working experiences and strong knowledge using framework ReactJs, React Native</p></li><li><p>Excellent analytical and problem solving skills</p></li><li><p>Able to working in team, communicative, honest and passionate</p></li><li><p>Willing to work full WFO in Tangerang</p></li></ul><p><strong>Deskripsi Pekerjaan :</strong></p><ul><li><p>Design, Develop, Analyze, troubleshooting related Frontend Development</p></li><li><p>Collaborate with Backend Developer.</p></li><li><p>Involved in all aspects of the development lifecycle, including development, Testing, UAT, deployment, warranty and post-warranty bug fixes.</p></li><li><p>Conduct analysis and problem solving of application accuracy, application dependency, reporting and technical function</p></li></ul><p><br></p>",
+				"abstract": "Kembangkan solusi frontend end-to-end dan berkontribusi pada inovasi teknologi perbankan.",
+				"salary": {
+					"label": "Rp 10.000.000 – Rp 12.000.000 per month",
+					"currencyLabel": null
+				},
+				"workTypes": {
+					"label": "Contract/Temp"
+				},
+				"listedAt": {
+					"dateTimeUtc": "2026-11-23T07:05:15.049Z"
+				},
+				"location": {
+					"label": "South Tangerang, Banten"
+				},
+				"advertiser": {
+					"id": "61020132",
+					"name": "PT Platinumetrix Global Inovasi"
+				},
+				"classifications": [
+					{
+						"label": "Developers/Programmers (Information & Communication Technology)"
+					}
+				],
+				"shareLink": "https://id.jobstreet.com/job/96058288?tracking=SHR-WEB-SharedJob-asia-4"
+			}
+		}
+	}
+}
