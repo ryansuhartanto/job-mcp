@@ -1,0 +1,264 @@
+{
+	"data": {
+		"searchJobsV3": {
+			"hasMore": true,
+			"jobsInPage": [
+				{
+					"city": null,
+					"company": {
+						"brandName": "DMS Group",
+						"id": "d1909a84-d60d-455e-b469-4bef07ca3e92",
+						"name": "PT Digital Mediatek Solusindo"
+					},
+					"country": { "code": "ID", "name": "Indonesia" },
+					"createdAt": "2026-04-18T11:46:44.638Z",
+					"id": "43445430-7936-45a6-882a-68c1d3de4eaa",
+					"location": {
+						"administrativeLevelName": "District",
+						"formattedName": "Jatinegara",
+						"level": 4,
+						"name": "Jatinegara",
+						"parents": [
+							{
+								"administrativeLevelName": "City",
+								"formattedName": "Jakarta Timur",
+								"level": 3,
+								"name": "Jakarta Timur"
+							},
+							{
+								"administrativeLevelName": "Province",
+								"formattedName": "DKI Jakarta",
+								"level": 2,
+								"name": "DKI Jakarta"
+							},
+							{
+								"administrativeLevelName": "Country",
+								"formattedName": "Indonesia",
+								"level": 1,
+								"name": "Indonesia"
+							}
+						]
+					},
+					"maxYearsOfExperience": 1,
+					"minYearsOfExperience": 0,
+					"salaries": null,
+					"shouldShowSalary": false,
+					"status": "OPEN",
+					"title": "Frontend Developer",
+					"type": "INTERNSHIP",
+					"updatedAt": "2026-11-26T18:12:41.421Z",
+					"workArrangementOption": "REMOTE"
+				},
+				{
+					"city": null,
+					"company": {
+						"brandName": "DMS Group",
+						"id": "d1909a84-d60d-455e-b469-4bef07ca3e92",
+						"name": "PT Digital Mediatek Solusindo"
+					},
+					"country": { "code": "ID", "name": "Indonesia" },
+					"createdAt": "2026-04-18T11:44:23.438Z",
+					"id": "fb253dd9-0891-4a98-9841-03352723f888",
+					"location": {
+						"administrativeLevelName": "District",
+						"formattedName": "Jatinegara",
+						"level": 4,
+						"name": "Jatinegara",
+						"parents": [
+							{
+								"administrativeLevelName": "City",
+								"formattedName": "Jakarta Timur",
+								"level": 3,
+								"name": "Jakarta Timur"
+							},
+							{
+								"administrativeLevelName": "Province",
+								"formattedName": "DKI Jakarta",
+								"level": 2,
+								"name": "DKI Jakarta"
+							},
+							{
+								"administrativeLevelName": "Country",
+								"formattedName": "Indonesia",
+								"level": 1,
+								"name": "Indonesia"
+							}
+						]
+					},
+					"maxYearsOfExperience": 1,
+					"minYearsOfExperience": 0,
+					"salaries": null,
+					"shouldShowSalary": false,
+					"status": "OPEN",
+					"title": "Frontend Developer",
+					"type": "INTERNSHIP",
+					"updatedAt": "2026-11-06T13:50:37.205279Z",
+					"workArrangementOption": "REMOTE"
+				},
+				{
+					"city": null,
+					"company": {
+						"brandName": null,
+						"id": "bf416730-e08a-4b13-a421-82ab44b66c96",
+						"name": "Pt. Ayo Menebar Kebaikan (jujura)"
+					},
+					"country": { "code": "ID", "name": "Indonesia" },
+					"createdAt": "2026-12-02T07:03:44.728067Z",
+					"id": "df9c4003-30ce-499c-b410-b7212ee7be8d",
+					"location": {
+						"administrativeLevelName": "District",
+						"formattedName": "Grogol",
+						"level": 4,
+						"name": "Grogol",
+						"parents": [
+							{
+								"administrativeLevelName": "Kabupaten",
+								"formattedName": "Kab. Sukoharjo",
+								"level": 3,
+								"name": "Sukoharjo"
+							},
+							{
+								"administrativeLevelName": "Province",
+								"formattedName": "Jawa Tengah",
+								"level": 2,
+								"name": "Jawa Tengah"
+							},
+							{
+								"administrativeLevelName": "Country",
+								"formattedName": "Indonesia",
+								"level": 1,
+								"name": "Indonesia"
+							}
+						]
+					},
+					"maxYearsOfExperience": 3,
+					"minYearsOfExperience": 1,
+					"salaries": [
+						{
+							"CurrencyCode": "IDR",
+							"maxAmount": 5000000,
+							"minAmount": 3500000,
+							"salaryMode": "MONTH",
+							"salaryType": "BASIC"
+						}
+					],
+					"shouldShowSalary": true,
+					"status": "OPEN",
+					"title": "Full Stack Developer (Remote)",
+					"type": "FULL_TIME",
+					"updatedAt": "2026-12-02T07:03:44.728067Z",
+					"workArrangementOption": "REMOTE"
+				},
+				{
+					"city": null,
+					"company": {
+						"brandName": null,
+						"id": "3291b7b6-ffc7-408c-b0a9-664ba592448f",
+						"name": "Cyber Olympus"
+					},
+					"country": { "code": "ID", "name": "Indonesia" },
+					"createdAt": "2026-08-18T08:29:43.243Z",
+					"id": "14abbe68-b7dd-468f-8d43-c407dc37ce32",
+					"location": {
+						"administrativeLevelName": "District",
+						"formattedName": "Kapanewon Ngaglik",
+						"level": 4,
+						"name": "Kapanewon Ngaglik",
+						"parents": [
+							{
+								"administrativeLevelName": "Kabupaten",
+								"formattedName": "Kab. Sleman",
+								"level": 3,
+								"name": "Sleman"
+							},
+							{
+								"administrativeLevelName": "Province",
+								"formattedName": "DI Yogyakarta",
+								"level": 2,
+								"name": "DI Yogyakarta"
+							},
+							{
+								"administrativeLevelName": "Country",
+								"formattedName": "Indonesia",
+								"level": 1,
+								"name": "Indonesia"
+							}
+						]
+					},
+					"maxYearsOfExperience": 10,
+					"minYearsOfExperience": 5,
+					"salaries": [
+						{
+							"CurrencyCode": "IDR",
+							"maxAmount": 22000000,
+							"minAmount": 20000000,
+							"salaryMode": "MONTH",
+							"salaryType": "BASIC"
+						}
+					],
+					"shouldShowSalary": true,
+					"status": "OPEN",
+					"title": "Backend Engineer Python",
+					"type": "FULL_TIME",
+					"updatedAt": "2026-12-01T01:53:54.71445Z",
+					"workArrangementOption": "REMOTE"
+				},
+				{
+					"city": null,
+					"company": {
+						"brandName": null,
+						"id": "949f3d46-d7f9-4250-8eea-7eabe8bcb562",
+						"name": "PT Bintang Internasional"
+					},
+					"country": { "code": "ID", "name": "Indonesia" },
+					"createdAt": "2026-12-01T00:42:46.466753Z",
+					"id": "3efa6a9a-3816-4eff-916f-5a2b29a64b23",
+					"location": {
+						"administrativeLevelName": "District",
+						"formattedName": "Tamalanrea",
+						"level": 4,
+						"name": "Tamalanrea",
+						"parents": [
+							{
+								"administrativeLevelName": "City",
+								"formattedName": "Makassar",
+								"level": 3,
+								"name": "Makassar"
+							},
+							{
+								"administrativeLevelName": "Province",
+								"formattedName": "Sulawesi Selatan",
+								"level": 2,
+								"name": "Sulawesi Selatan"
+							},
+							{
+								"administrativeLevelName": "Country",
+								"formattedName": "Indonesia",
+								"level": 1,
+								"name": "Indonesia"
+							}
+						]
+					},
+					"maxYearsOfExperience": 3,
+					"minYearsOfExperience": 1,
+					"salaries": [
+						{
+							"CurrencyCode": "IDR",
+							"maxAmount": 11000000,
+							"minAmount": 8000000,
+							"salaryMode": "MONTH",
+							"salaryType": "BASIC"
+						}
+					],
+					"shouldShowSalary": true,
+					"status": "OPEN",
+					"title": "ICT Developer Officer",
+					"type": "CONTRACT",
+					"updatedAt": "2026-12-01T00:42:46.466753Z",
+					"workArrangementOption": "REMOTE"
+				}
+			]
+		}
+	},
+	"isAuthenticated": false
+}

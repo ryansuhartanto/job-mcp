@@ -1,0 +1,52 @@
+{
+	"data": {
+		"getJobById": {
+			"city": null,
+			"company": {
+				"brandName": "DMS Group",
+				"id": "d1909a84-d60d-455e-b469-4bef07ca3e92",
+				"name": "PT Digital Mediatek Solusindo"
+			},
+			"country": { "code": "ID", "name": "Indonesia" },
+			"createdAt": "2026-04-18T11:46:44.638Z",
+			"descriptionJsonString": "{\"blocks\":[{\"data\":{},\"text\":\"Deskripsi Pekerjaan\",\"type\":\"unstyled\",\"depth\":0,\"entityRanges\":[],\"inlineStyleRanges\":[{\"style\":\"BOLD\",\"length\":19,\"offset\":0}],\"key\":\"bbajs\"},{\"depth\":0,\"entityRanges\":[],\"inlineStyleRanges\":[],\"key\":\"4fteh\",\"data\":{},\"text\":\"Sebagai Staff Frontend Developer, Anda akan bertanggung jawab dalam mengembangkan dan mengoptimalkan tampilan antarmuka (user interface) aplikasi berbasis web agar interaktif, responsif, dan memiliki pengalaman pengguna (user experience) yang optimal.\",\"type\":\"unstyled\"},{\"entityRanges\":[],\"inlineStyleRanges\":[],\"key\":\"fejjq\",\"data\":{},\"text\":\"\",\"type\":\"unstyled\",\"depth\":0},{\"key\":\"cj6at\",\"data\":{},\"text\":\"Tanggung Jawab Utama\",\"type\":\"unstyled\",\"depth\":0,\"entityRanges\":[],\"inlineStyleRanges\":[{\"style\":\"BOLD\",\"length\":20,\"offset\":0}]},{\"inlineStyleRanges\":[],\"key\":\"crequ\",\"data\":{},\"text\":\"Mengembangkan tampilan website/aplikasi sesuai dengan desain UI/UX\",\"type\":\"unstyled\",\"depth\":0,\"entityRanges\":[]},{\"text\":\"Menerjemahkan desain dari Figma/Adobe XD menjadi kode yang responsif\",\"type\":\"unstyled\",\"depth\":0,\"entityRanges\":[],\"inlineStyleRanges\":[],\"key\":\"6hnbk\",\"data\":{}},{\"inlineStyleRanges\":[],\"key\":\"es66\",\"data\":{},\"text\":\"Mengoptimalkan performa frontend agar cepat dan stabil\",\"type\":\"unstyled\",\"depth\":0,\"entityRanges\":[]},{\"key\":\"9ha22\",\"data\":{},\"text\":\"Melakukan debugging dan perbaikan bug\",\"type\":\"unstyled\",\"depth\":0,\"entityRanges\":[],\"inlineStyleRanges\":[]},{\"entityRanges\":[],\"inlineStyleRanges\":[],\"key\":\"fkthd\",\"data\":{},\"text\":\"Berkolaborasi dengan backend untuk integrasi API\",\"type\":\"unstyled\",\"depth\":0},{\"type\":\"unstyled\",\"depth\":0,\"entityRanges\":[],\"inlineStyleRanges\":[],\"key\":\"6j21\",\"data\":{},\"text\":\"Memastikan kompatibilitas lintas browser dan perangkat\"},{\"depth\":0,\"entityRanges\":[],\"inlineStyleRanges\":[],\"key\":\"1n4av\",\"data\":{},\"text\":\"Maintenance dan improvement fitur yang sudah ada\",\"type\":\"unstyled\"},{\"data\":{},\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"entityRanges\":[],\"inlineStyleRanges\":[],\"key\":\"6nsp\"},{\"depth\":0,\"entityRanges\":[],\"inlineStyleRanges\":[{\"style\":\"BOLD\",\"length\":19,\"offset\":0}],\"key\":\"7mpm4\",\"data\":{},\"text\":\"Kualifikasi (Wajib)\",\"type\":\"unstyled\"},{\"inlineStyleRanges\":[],\"key\":\"d8lnp\",\"data\":{},\"text\":\"Pendidikan minimal D3/S1 di bidang terkait\",\"type\":\"unstyled\",\"depth\":0,\"entityRanges\":[]},{\"text\":\"Menguasai HTML, CSS, dan JavaScript (WAJIB)\",\"type\":\"unstyled\",\"depth\":0,\"entityRanges\":[],\"inlineStyleRanges\":[],\"key\":\"dbfjk\",\"data\":{}},{\"type\":\"unstyled\",\"depth\":0,\"entityRanges\":[],\"inlineStyleRanges\":[],\"key\":\"cjuqr\",\"data\":{},\"text\":\"Memahami konsep responsive design dan cross-browser compatibility\"},{\"data\":{},\"text\":\"Mampu mengintegrasikan API (REST API) ke frontend\",\"type\":\"unstyled\",\"depth\":0,\"entityRanges\":[],\"inlineStyleRanges\":[],\"key\":\"1up6i\"},{\"key\":\"c3fsf\",\"data\":{},\"text\":\"Memiliki kemampuan problem solving yang baik\",\"type\":\"unstyled\",\"depth\":0,\"entityRanges\":[],\"inlineStyleRanges\":[]},{\"text\":\"Mampu bekerja secara tim maupun individu\",\"type\":\"unstyled\",\"depth\":0,\"entityRanges\":[],\"inlineStyleRanges\":[],\"key\":\"7f5gp\",\"data\":{}},{\"data\":{},\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"entityRanges\":[],\"inlineStyleRanges\":[],\"key\":\"2sd8s\"},{\"data\":{},\"text\":\"Kualifikasi Tambahan (Nilai Plus)\",\"type\":\"unstyled\",\"depth\":0,\"entityRanges\":[],\"inlineStyleRanges\":[{\"style\":\"BOLD\",\"length\":33,\"offset\":0}],\"key\":\"13ga1\"},{\"inlineStyleRanges\":[],\"key\":\"1nnej\",\"data\":{},\"text\":\"Menguasai framework seperti React.js / Vue.js / Angular\",\"type\":\"unstyled\",\"depth\":0,\"entityRanges\":[]},{\"data\":{},\"text\":\"Familiar dengan Tailwind CSS / Bootstrap\",\"type\":\"unstyled\",\"depth\":0,\"entityRanges\":[],\"inlineStyleRanges\":[],\"key\":\"cca5k\"},{\"entityRanges\":[],\"inlineStyleRanges\":[],\"key\":\"a7b8\",\"data\":{},\"text\":\"Menggunakan Git (version control)\",\"type\":\"unstyled\",\"depth\":0},{\"type\":\"unstyled\",\"depth\":0,\"entityRanges\":[],\"inlineStyleRanges\":[],\"key\":\"6f1ui\",\"data\":{},\"text\":\"Memahami dasar UI/UX\"},{\"type\":\"unstyled\",\"depth\":0,\"entityRanges\":[],\"inlineStyleRanges\":[],\"key\":\"aafgp\",\"data\":{},\"text\":\"Pengalaman di project ERP / SaaS / Web App\"}],\"entityMap\":{}}",
+			"id": "43445430-7936-45a6-882a-68c1d3de4eaa",
+			"location": {
+				"administrativeLevelName": "District",
+				"formattedName": "Jatinegara",
+				"level": 4,
+				"name": "Jatinegara",
+				"parents": [
+					{
+						"administrativeLevelName": "City",
+						"formattedName": "Jakarta Timur",
+						"level": 3,
+						"name": "Jakarta Timur"
+					},
+					{
+						"administrativeLevelName": "Province",
+						"formattedName": "DKI Jakarta",
+						"level": 2,
+						"name": "DKI Jakarta"
+					},
+					{
+						"administrativeLevelName": "Country",
+						"formattedName": "Indonesia",
+						"level": 1,
+						"name": "Indonesia"
+					}
+				]
+			},
+			"maxYearsOfExperience": 1,
+			"minYearsOfExperience": 0,
+			"salaries": null,
+			"shouldShowSalary": false,
+			"status": "OPEN",
+			"title": "Frontend Developer",
+			"type": "INTERNSHIP",
+			"updatedAt": "2026-11-26T18:12:41.421Z",
+			"workArrangementOption": "REMOTE"
+		}
+	},
+	"isAuthenticated": false
+}

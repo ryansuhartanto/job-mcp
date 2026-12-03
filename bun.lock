@@ -11,6 +11,14 @@
         "vite-plus": "^1.8.0",
       },
     },
+    "boards/glints": {
+      "name": "@job-mcp/glints",
+      "version": "0.0.0",
+      "dependencies": {
+        "@job-mcp/core": "workspace:*",
+        "zod": "catalog:",
+      },
+    },
     "packages/core": {
       "name": "@job-mcp/core",
       "version": "0.0.0",
@@ -76,6 +84,8 @@
     "@gitmoji/parser-opts": ["@gitmoji/parser-opts@1.4.0", "", { "dependencies": { "@gitmoji/gitmoji-regex": "1.0.0" } }, "sha512-zzmx/vtpdB/ijjUm7u9OzHNCXWKpSbzVEgVzOzhilMgoTBlUDyInZFUtiCTV+Wf4oCP9nxGa/kQGQFfN+XLH1g=="],
 
     "@job-mcp/core": ["@job-mcp/core@workspace:packages/core"],
+
+    "@job-mcp/glints": ["@job-mcp/glints@workspace:boards/glints"],
 
     "@jridgewell/resolve-uri": ["@jridgewell/resolve-uri@3.1.3", "", {}, "sha512-lhTtjtoEArWBjismtfS761S9Hlyn+nIZqOZVYoZ1Xn82PMNMVnk+jj/NhC4fAXGTs7ydONcJiR5vyQBTMDu27g=="],
 
