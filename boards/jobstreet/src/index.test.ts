@@ -112,6 +112,19 @@ describe("jobstreet.search", () => {
 		});
 	});
 
+	it("reads a one-part location as the province", async () => {
+		const result = await createJobStreet(fakeClearance()).search(
+			{ query: "frontend", page: 1, limit: 5 },
+			{ http: fakeHttp(search) },
+		);
+
+		expect(result.jobs[1]).toMatchObject({
+			location: "Jakarta",
+			region: "Jakarta",
+		});
+		expect(result.jobs[1]).not.toHaveProperty("city");
+	});
+
 	it("leaves out a salary the advertiser hid", async () => {
 		const result = await createJobStreet(fakeClearance()).search(
 			{ query: "frontend", page: 1, limit: 5 },

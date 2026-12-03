@@ -142,11 +142,22 @@ export function jobUrl(id: string): string {
 	return `${ORIGIN}/job/${encodeURIComponent(id)}`;
 }
 
+/** The label JobStreet gives a job open anywhere in the country. */
+const COUNTRY_LABEL = "Indonesia";
+
 function place(label: string | null | undefined) {
 	const text = nonBlank(label);
-	const [city, region] = (text ?? "")
+	const parts = (text ?? "")
 		.split(",")
-		.map((part) => part.trim() || undefined);
+		.map((part) => part.trim())
+		.filter(Boolean);
+	// A one-part label is the country or a province ("Jakarta").
+	if (parts.length === 1)
+		return {
+			location: text,
+			region: text === COUNTRY_LABEL ? undefined : text,
+		};
+	const [city, region] = parts;
 	return { location: text, city, region };
 }
 
