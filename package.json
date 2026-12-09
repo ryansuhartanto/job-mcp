@@ -38,7 +38,7 @@
 	},
 	"devDependencies": {
 		"@commitlint/cli": "^21.3.0",
-		"@kekkon-nexus/config": "^4.3.1",
+		"@kekkon-nexus/config": "^4.4.0",
 		"@types/bun": "^1.4.5",
 		"vite-plus": "^1.8.0"
 	},
